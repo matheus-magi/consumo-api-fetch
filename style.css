@@ -1,10 +1,19 @@
-body{
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
     margin: 0;
     padding: 0;
+    box-sizing:border-box;
+}
+
+
+body{
     display: flex;
     flex-direction: column;
+    font-family: 'Poppins', sans-serif;
     align-items: center;
     background-color: rgb(109, 190, 190);
+    gap: 25px;
 }
 
 header{
@@ -14,42 +23,59 @@ header{
 
 button{
     width: 100px;
-    padding: 5px;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    transition: transform 0.2s ease;
 }
 
 button:hover{
     cursor: pointer;
-}
-
-
-
-h1{
-    margin: 0 
+    transform: scale(1.05)
 }
 
 li{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
     border: solid black 2px;
     padding: 10px;
-    width: 250px;
-    padding: 15px;
-    box-sizing: border-box;
-    background-color: rgb(221, 221, 40);
+    width: 300px;
+    background-color: #f7f2b4;
     border-radius: 10px;
+    min-height: 220px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,.2)
 }
 
 li p{
-    font-size: 18px;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+li p:first-child{
+    font-size: 22px;
+    font-weight: 600;
 }
 
 ul{
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
     list-style: none;
-    justify-content: center;
     max-width: 90%;
 }
 
 .erro{
     color:  red;
+}
+
+#controles{
+    display: flex;
+    gap: 15px;
+}
+
+[hidden]{
+    display: none !important;
 }
